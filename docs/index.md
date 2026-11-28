@@ -15,14 +15,7 @@ Munich, Germany
 
 <ul class="news-list">
 {% for post in site.posts limit:5 %}
-  <li>
-    {% if post.thumbnail %}<a class="news-thumb" href="{{ post.url | relative_url }}"><img src="{{ post.thumbnail | relative_url }}" alt=""></a>{% endif %}
-    <div class="news-text">
-      <span class="news-date">{% if post.display_date %}{{ post.display_date }}{% else %}{{ post.date | date: "%b %-d, %Y" }}{% endif %}</span>
-      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
-      <span class="news-excerpt">{{ post.excerpt | strip_html | strip }}</span>
-    </div>
-  </li>
+{% include news_item.html post=post %}
 {% endfor %}
 </ul>
 
