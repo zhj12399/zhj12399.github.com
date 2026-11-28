@@ -627,3 +627,30 @@ footer hr {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
+
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+  margin: 0 0 20px;
+}
+
+.photo-grid figure {
+  margin: 0;
+}
+
+.photo-grid img {
+  width: auto;
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  border: 1px solid #e5e5e5;
+}
+
+.photo-grid figcaption {
+  margin-top: 6px;
+  color: #666;
+  font-size: 13px;
+  line-height: 1.4;
+}
