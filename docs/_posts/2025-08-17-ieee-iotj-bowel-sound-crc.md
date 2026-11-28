@@ -6,7 +6,7 @@ thumbnail: /pics/news/2025-08-iotj-bowel-thumb.jpg
 excerpt: "Listening to the gut: portable bowel sound devices that help screen for colorectal cancer."
 ---
 
-Our paper "**Toward Practical Colorectal Cancer Diagnosis: A Bowel-Sound-Based System With Portable Sensor and On-Board Lightweight AI Model**" has been accepted by **_IEEE Internet of Things Journal_**.<br>
+Our paper "**[Toward Practical Colorectal Cancer Diagnosis: A Bowel-Sound-Based System With Portable Sensor and On-Board Lightweight AI Model](https://ieeexplore.ieee.org/document/11131175)**" has been accepted by **_IEEE Internet of Things Journal_**.<br>
 **Haojie Zhang**\#, Fuze Tian\#, Yang Tan, Lin Shen, Enze Li, Jiedong Ma, Jingyu Liu, Kun Qian, Jing Li, Bin Hu, Yoshiharu Yamamoto, and Björn W. Schuller.
 
 <figure class="news-figure">

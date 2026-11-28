@@ -6,7 +6,7 @@ thumbnail: /pics/news/2025-11-jbhi-audition-thumb.jpg
 excerpt: "Does imitating how the human ear hears help computers detect disease from sound? An interpretable comparative study."
 ---
 
-Our paper "**Can Information Representations Inspired by the Human Auditory Perception Benefit Computer Audition-Based Disease Detection? An Interpretable Comparative Study**" has been accepted by **_IEEE Journal of Biomedical and Health Informatics_**.<br>
+Our paper "**[Can Information Representations Inspired by the Human Auditory Perception Benefit Computer Audition-Based Disease Detection? An Interpretable Comparative Study](https://ieeexplore.ieee.org/document/11271376)**" has been accepted by **_IEEE Journal of Biomedical and Health Informatics_**.<br>
 Zhihua Wang\#, **Haojie Zhang**\#, Yang Tan, Rui Wang, Kun Qian, Bin Hu, Yoshiharu Yamamoto, and Björn W. Schuller.
 
 <figure class="news-figure news-figure-medium">

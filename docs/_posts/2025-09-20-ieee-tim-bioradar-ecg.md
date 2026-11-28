@@ -6,7 +6,7 @@ thumbnail: /pics/news/2025-09-tim-bioradar-thumb.jpg
 excerpt: "Listening to the heartbeat with radar: contactless ECG reconstruction with a tiny model that runs on a microcontroller."
 ---
 
-Our paper "**An Onboard Executable Multitask Network Model for Bioradar-Based ECG Signal Reconstruction Using High-Fidelity DHD Signals**" has been accepted by **_IEEE Transactions on Instrumentation and Measurement_**.<br>
+Our paper "**[An Onboard Executable Multitask Network Model for Bioradar-Based ECG Signal Reconstruction Using High-Fidelity DHD Signals](https://ieeexplore.ieee.org/document/11192554/)**" has been accepted by **_IEEE Transactions on Instrumentation and Measurement_**.<br>
 Fuze Tian\#, **Haojie Zhang**\#, Jie Liu, Jingyu Liu, Mingqi Zhao, Kun Qian, Qinglin Zhao, Bin Hu, Yoshiharu Yamamoto, and Björn W. Schuller.
 
 <figure class="news-figure">

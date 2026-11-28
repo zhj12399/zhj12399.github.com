@@ -6,7 +6,7 @@ thumbnail: /pics/news/2025-02-tmc-cad-thumb.jpg
 excerpt: "An all-in-one handheld heart sound device that helps screen for coronary artery disease."
 ---
 
-Our paper "**An AI-Assisted All-in-One Integrated Coronary Artery Disease Diagnosis System Using a Portable Heart Sound Sensor With an On-Board Executable Lightweight Model**" has been accepted by **_IEEE Transactions on Mobile Computing_**.<br>
+Our paper "**[An AI-Assisted All-in-One Integrated Coronary Artery Disease Diagnosis System Using a Portable Heart Sound Sensor With an On-Board Executable Lightweight Model](https://ieeexplore.ieee.org/document/10909628)**" has been accepted by **_IEEE Transactions on Mobile Computing_**.<br>
 **Haojie Zhang**\#, Fuze Tian\#, Yang Tan, Lin Shen, Jingyu Liu, Jie Liu, Kun Qian, Yalei Han, Gong Su, Bin Hu, Björn W. Schuller, and Yoshiharu Yamamoto.
 
 <figure class="news-figure">

@@ -7,7 +7,7 @@ thumbnail: /pics/news/2026-09-iotj-tflsnet-thumb.jpg
 excerpt: "A tiny neural network that turns an ordinary smartphone into a heart sound screening tool."
 ---
 
-Our paper "**TF-LSNet: Lightweight Heart Sound Classification via Large-Small Receptive Field Modeling and Reinforced Distillation**" has been accepted by **_IEEE Internet of Things Journal_**.<br>
+Our paper "**[TF-LSNet: Lightweight Heart Sound Classification via Large-Small Receptive Field Modeling and Reinforced Distillation](https://ieeexplore.ieee.org/document/11701489)**" has been accepted by **_IEEE Internet of Things Journal_**.<br>
 Xin Ma\#, Enze Li\#, **Haojie Zhang**, Kun Qian, Bin Hu, and Björn W. Schuller.
 
 <figure class="news-figure">

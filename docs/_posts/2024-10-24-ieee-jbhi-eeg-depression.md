@@ -6,7 +6,7 @@ thumbnail: /pics/news/2024-10-jbhi-eeg-thumb.jpg
 excerpt: "A wearable three-lead EEG headband that helps screen for depression on the device itself."
 ---
 
-Our paper "**An On-Board Executable Multi-Feature Transfer-Enhanced Fusion Model for Three-Lead EEG Sensor-Assisted Depression Diagnosis**" has been accepted by **_IEEE Journal of Biomedical and Health Informatics_**.<br>
+Our paper "**[An On-Board Executable Multi-Feature Transfer-Enhanced Fusion Model for Three-Lead EEG Sensor-Assisted Depression Diagnosis](https://ieeexplore.ieee.org/document/10736629)**" has been accepted by **_IEEE Journal of Biomedical and Health Informatics_**.<br>
 Fuze Tian\#, **Haojie Zhang**\#, Yang Tan, Lixian Zhu, Lin Shen, Kun Qian, Bin Hu, Björn W. Schuller, and Yoshiharu Yamamoto.
 
 <figure class="news-figure">
