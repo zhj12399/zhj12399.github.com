@@ -629,15 +629,27 @@ footer hr {
 }
 
 .photo-grid {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  display: flex;
   gap: 14px;
-  align-items: start;
+  align-items: flex-start;
   margin: 0 0 20px;
 }
 
 .photo-grid figure {
+  flex: var(--ar, 1) 1 0;
+  min-width: 0;
   margin: 0;
+}
+
+@media screen and (max-width: 600px) {
+  .photo-grid {
+    flex-direction: column;
+  }
+
+  .photo-grid figure {
+    flex: none;
+    width: 100%;
+  }
 }
 
 .photo-grid img {
@@ -653,4 +665,8 @@ footer hr {
   color: #666;
   font-size: 13px;
   line-height: 1.4;
+}
+
+.news-figure-small {
+  max-width: 440px;
 }
