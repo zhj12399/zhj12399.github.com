@@ -10,6 +10,24 @@ Prior to this, I received the B.S. and M.Eng. degrees from Beijing Institute of 
 [Technische Universität München (TUM)](https://www.tum.de/),
 Munich, Germany
 
+
+# News
+
+<ul class="news-list">
+{% for post in site.posts limit:3 %}
+  <li>
+    {% if post.thumbnail %}<a class="news-thumb" href="{{ post.url | relative_url }}"><img src="{{ post.thumbnail | relative_url }}" alt=""></a>{% endif %}
+    <div class="news-text">
+      <span class="news-date">{% if post.display_date %}{{ post.display_date }}{% else %}{{ post.date | date: "%b %-d, %Y" }}{% endif %}</span>
+      <a href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      <span class="news-excerpt">{{ post.excerpt | strip_html | strip }}</span>
+    </div>
+  </li>
+{% endfor %}
+</ul>
+
+<p><a href="{{ '/news' | relative_url }}">All news &rarr;</a></p>
+
 # Education
 ## Doctoral Education
 * Degree: Doctor of Engineering (Dr.-Ing.)
