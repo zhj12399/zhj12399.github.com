@@ -3,7 +3,7 @@ layout: post
 title: "Three Honors for My Master's Graduation"
 date: 2026-06-15
 display_date: "June 2026"
-thumbnail: /pics/news/2026-06-honors-thumb.jpg
+thumbnail: /pics/news/2026-06-honors-collage.jpg
 excerpt: "Beijing Outstanding Graduate, BIT Outstanding Graduate, and BIT Outstanding Master's Thesis."
 ---
 

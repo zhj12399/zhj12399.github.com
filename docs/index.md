@@ -14,7 +14,7 @@ Munich, Germany
 # News
 
 <ul class="news-list">
-{% for post in site.posts limit:3 %}
+{% for post in site.posts limit:5 %}
   <li>
     {% if post.thumbnail %}<a class="news-thumb" href="{{ post.url | relative_url }}"><img src="{{ post.thumbnail | relative_url }}" alt=""></a>{% endif %}
     <div class="news-text">

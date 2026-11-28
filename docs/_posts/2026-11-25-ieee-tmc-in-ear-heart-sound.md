@@ -14,10 +14,3 @@ Our paper "**Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-B
 </figure>
 
 **What is an in-ear stethoscope?** Wear earbuds in a quiet room and you can sometimes feel your own heartbeat. Heart vibrations travel through the body by bone conduction and are amplified inside the sealed ear canal (the *occlusion effect*). We turn this effect into a sensing method: an ordinary in-ear earphone records heart sounds directly from the ear, with no chest-worn stethoscope and no need to find the right spot on the chest.
-
-* **Recording.** A shared-clock setup captures the left ear, the right ear and a reference electronic stethoscope at the same time, so the in-ear signal can be learned against a sample-aligned reference.
-* **Recovery.** A Dual-Channel UNet (DCUNet) cleans up and reconstructs the weak, noisy in-ear signal. Its lightweight version reaches a Pearson correlation of 85.67% with the reference stethoscope.
-* **Screening.** A physics-inspired contrastive network (PiCNet) detects abnormal heart sounds. Its lightweight version reaches 92.5% UAR on PhysioNet/CinC 2016 with only 1.09M parameters.
-* **On your phone.** Both models run on a smartphone.
-
-This is a screening-oriented proof of concept for quiet or playback-free situations such as short resting measurements, spot checks and sleep, not a replacement for clinical diagnosis.
