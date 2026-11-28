@@ -641,8 +641,8 @@ footer hr {
 }
 
 .photo-grid img {
-  width: auto;
-  max-width: 100%;
+  width: 100%;
+  max-width: none;
   height: auto;
   margin: 0;
   border: 1px solid #e5e5e5;
