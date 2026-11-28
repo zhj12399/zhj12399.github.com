@@ -14,4 +14,4 @@ Fuze Tian\#, **Haojie Zhang**\#, Jie Liu, Jingyu Liu, Mingqi Zhao, Kun Qian, Qin
   <figcaption>Fig. 1. An overview of the designed high-SNR I/Q baseband signal acquisition bioradar system, the developed high-linearity arctangent demodulation method, and the proposed lightweight U-Net-based model for high-fidelity ECG signal reconstruction.</figcaption>
 </figure>
 
-**Radar “auscultation”.** Our bioradar listens to the heartbeat without touching the body: it senses the tiny vibrations of the chest wall, and a lightweight U-Net turns them into an ECG waveform. The model reaches a Pearson correlation of up to 95.17% with the reference ECG, and it is small enough to run on a microcontroller, using only about 29 MB of RAM and 380 mW.
+**Radar “auscultation”.** Our bioradar listens to the heartbeat without touching the body: it senses the tiny vibrations of the chest wall, and a lightweight U-Net turns them into an ECG waveform. The reconstructed ECG agrees well with a reference ECG, and the model is small enough to run on a microcontroller.
