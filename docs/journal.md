@@ -1,7 +1,7 @@
 # Journal Paper
 ## 2026
 * Enze Li, **Haojie Zhang**, Xin Ma, Kun Qian\*, Fuze Tian\*, Bin Hu\*, Yoshiharu Yamamoto, and Björn W. Schuller,
-"Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring",
+"[Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring](https://ieeexplore.ieee.org/document/11816556)",
 **_IEEE Transactions on Mobile Computing_**, pp.1-18, 2026. {% include bibtex-button.html key="li2026sound" %}
 
 * Xin Ma\#, Enze Li\#, **Haojie Zhang**, Kun Qian\*, Bin Hu\*, and Björn W. Schuller,

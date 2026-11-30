@@ -6,7 +6,7 @@ thumbnail: /pics/news/2026-11-tmc-in-ear-thumb.jpg
 excerpt: "Turning ordinary earbuds into a stethoscope: our in-ear heart sound system for mobile cardiovascular screening."
 ---
 
-Our paper "**Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring**" has been accepted by **_IEEE Transactions on Mobile Computing_**.<br>
+Our paper "**[Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring](https://ieeexplore.ieee.org/document/11816556)**" has been accepted by **_IEEE Transactions on Mobile Computing_**.<br>
 Enze Li, **Haojie Zhang**, Xin Ma, Kun Qian, Fuze Tian, Bin Hu, Yoshiharu Yamamoto, and Björn W. Schuller.
 
 <figure class="news-figure">
