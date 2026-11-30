@@ -10,6 +10,8 @@ Prior to this, I received the B.S. and M.Eng. degrees from Beijing Institute of 
 [Technische Universität München (TUM)](https://www.tum.de/),
 Munich, Germany
 
+[My profile page at CHI](https://kiinformatik.mri.tum.de/en/chair-health-informatics/team/haojie_zhang)
+
 
 # News
 
