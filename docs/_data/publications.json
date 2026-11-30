@@ -2,7 +2,7 @@
   "li2026sound": {
     "id": "j20",
     "title": "Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring",
-    "bibtex": "@article{li2026sound,\n  title = {{Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring}},\n  author = {Li, Enze and Zhang, Haojie and Ma, Xin and Qian, Kun and Tian, Fuze and Hu, Bin and Yamamoto, Yoshiharu and Schuller, Björn W.},\n  journal = {IEEE Transactions on Mobile Computing},\n  year = {2026},\n  pages = {1--18},\n  publisher = {IEEE},\n  url = {https://ieeexplore.ieee.org/document/11816556}\n}",
+    "bibtex": "@article{li2026sound,\n  title = {{Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring}},\n  author = {Li, Enze and Zhang, Haojie and Ma, Xin and Qian, Kun and Tian, Fuze and Hu, Bin and Yamamoto, Yoshiharu and Schuller, Björn W.},\n  journal = {IEEE Transactions on Mobile Computing},\n  year = {2026},\n  pages = {1--18},\n  note = {Early Access},\n  publisher = {IEEE},\n  url = {https://ieeexplore.ieee.org/document/11816556}\n}",
     "verified_on": "2026-11-24",
     "key_source": "Generated from the site owner’s citation in Scholar-style format",
     "sources": [
@@ -16,6 +16,7 @@
       "journal": "IEEE Transactions on Mobile Computing",
       "year": "2026",
       "pages": "1--18",
+      "note": "Early Access",
       "publisher": "IEEE",
       "url": "https://ieeexplore.ieee.org/document/11816556"
     }
