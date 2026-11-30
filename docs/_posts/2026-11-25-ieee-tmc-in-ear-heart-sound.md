@@ -10,7 +10,7 @@ Our paper "**[Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-
 Enze Li, **Haojie Zhang**, Xin Ma, Kun Qian, Fuze Tian, Bin Hu, Yoshiharu Yamamoto, and Björn W. Schuller.
 
 <figure class="news-figure">
-  <img src="{{ '/pics/news/2026-11-tmc-in-ear-fig1.jpg' | relative_url }}" alt="Overview of the in-ear heart sound framework: ear anatomy and acquisition principle, the recording setup, and the mobile recovery and screening workflow" width="1800" height="959" loading="lazy" decoding="async">
+  <img src="{{ '/pics/news/2026-11-tmc-in-ear-fig1.jpg' | relative_url }}" alt="Overview of the in-ear heart sound framework: ear anatomy and acquisition principle, the recording setup, and the mobile recovery and screening workflow" width="1600" height="867" loading="lazy" decoding="async">
   <figcaption>Fig. 1. Overview of the proposed framework. (a) Ear anatomy, vascular transmission pathway, and in-ear acquisition principle. (b) Custom setup for synchronised bilateral in-ear and reference electronic-stethoscope recording. (c) Workflow of the mobile-assisted in-ear heart sound recovery and screening system.</figcaption>
 </figure>
 
