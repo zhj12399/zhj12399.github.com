@@ -1,4 +1,22 @@
 {
+  "li2026e2p": {
+    "id": "j21",
+    "title": "E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening",
+    "bibtex": "@article{li2026e2p,\n  title = {{E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening}},\n  author = {Li, Enze and Ma, Xin and Feng, Yifan and Tan, Yang and Zhang, Haojie and Qian, Kun and Hu, Bin and Schuller, Björn W.},\n  journal = {Pattern Recognition},\n  year = {2026},\n  pages = {1--35},\n  note = {Accepted},\n  publisher = {Elsevier}\n}",
+    "verified_on": "2026-12-10",
+    "key_source": "Generated from the site owner’s acceptance e-mail and accepted manuscript",
+    "sources": [],
+    "verification_note": "The site owner supplied the acceptance e-mail and the 35-page accepted manuscript. The journal, author list, year and page count come from those. The paper is not yet published, so no DOI, volume, issue or publisher page exists yet.",
+    "metadata": {
+      "title": "{E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening}",
+      "author": "Li, Enze and Ma, Xin and Feng, Yifan and Tan, Yang and Zhang, Haojie and Qian, Kun and Hu, Bin and Schuller, Björn W.",
+      "journal": "Pattern Recognition",
+      "year": "2026",
+      "pages": "1--35",
+      "note": "Accepted",
+      "publisher": "Elsevier"
+    }
+  },
   "li2026sound": {
     "id": "j20",
     "title": "Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring",

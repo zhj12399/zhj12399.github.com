@@ -2,7 +2,7 @@
 
 Initial full audit: 2026-10-13. Latest individual-entry check: 2026-11-24.
 
-43 entries: 20 journals and 23 conference/technical-report entries.
+44 entries: 21 journals and 23 conference/technical-report entries.
 
 The user authorized Scholar-style keys after the raw export triggered a Google human-verification page. Keys use the first author surname, the year in the author Scholar record, and the first title word (omitting a/an/the). The bilingual Chinese paper uses its English title for the key. Citation year follows the publisher record when available; this may differ from the key year.
 
@@ -10,6 +10,7 @@ All author lists are complete; author-role markers are excluded. Publisher-regis
 
 | Key | Entry | Evidence and remaining limits |
 | --- | --- | --- |
+| `li2026e2p` | E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening | The site owner supplied the acceptance e-mail and the accepted manuscript (Pattern Recognition, 35 pages). Not yet published, so no DOI, volume or issue exists yet. |
 | `li2026sound` | Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring | The site owner supplied the title, author list, journal, year and pages. A matching article DOI or publisher page was not found. [source 1](https://www.computer.org/csdl/journal/tm/) |
 | `ma2026tf` | TF-LSNet: Lightweight Heart Sound Classification via Large-Small Receptive Field Modeling and Reinforced Distillation | The IEEE deposit in Crossref lists volume 13, issue 23, pages 58364–58381. [source 1](https://api.crossref.org/works/10.1109/jiot.2026.3736010); [source 2](https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=Q6bJyiwAAAAJ&pagesize=100&citation_for_view=Q6bJyiwAAAAJ:R3hNpaxXUhUC); [source 3](https://ieeexplore.ieee.org/abstract/document/11701489/) |
 | `feng2026federated` | Federated Prototype Learning for Cardiovascular Diseases Recognition Under Non-Independent and Non-Identically Distributed Heart Sounds | Publisher-registered metadata checked against the author Scholar record [source 1](https://api.crossref.org/works/10.1109/tnnls.2026.3722372); [source 2](https://scholar.google.com/citations?view_op=view_citation&hl=en&oe=ASCII&user=Q6bJyiwAAAAJ&pagesize=100&citation_for_view=Q6bJyiwAAAAJ:TQgYirikUcIC) |
