@@ -15,3 +15,5 @@ Fuze Tian\#, **Haojie Zhang**\#, Yang Tan, Lixian Zhu, Lin Shen, Kun Qian, Bin H
 </figure>
 
 **An EEG headband for depression screening.** A light headband with three EEG electrodes records brain activity while the wearer listens to short emotional sounds, and a compact model running on the headband's own chip helps tell depressed from healthy people, with no computer or cloud needed.
+
+**Update:** this paper has since been selected as an **ESI Highly Cited Paper**.

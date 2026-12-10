@@ -15,3 +15,5 @@ Zhihua Wang\#, **Haojie Zhang**\#, Yang Tan, Rui Wang, Kun Qian, Bin Hu, Yoshiha
 </figure>
 
 **Hearing like the ear.** The human ear does not hear all frequencies equally. We compared several sound features designed to mimic this, using depression detection from speech and abnormal heart sound detection as examples, and used explainable AI to understand why some of them work better, especially in noisy recordings.
+
+**Update:** this paper has since been selected as an **ESI Highly Cited Paper**.
