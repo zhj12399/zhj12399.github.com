@@ -5,7 +5,7 @@
 in **_Proceedings of the 15th International Conference on Learning Representations (ICLR)_**, Accepted, San Francisco, USA, April 2027. {% include bibtex-button.html key="yang2027lmtc" %}
 
 ## 2026
-* Boyang Meng\#, Mengkai Sun\#, Haojie Zhang, Kun Qian\*, Wei Xue, Bin Hu\*, and Björn W Schuller,
+* Boyang Meng\#, Mengkai Sun\#, **Haojie Zhang**, Kun Qian\*, Wei Xue, Bin Hu\*, and Björn W Schuller,
 "[Similarity as Evidence: An Explainable Siamese Framework for Snore Sound Classification](https://www.isca-archive.org/interspeech_2026/meng26f_interspeech.html)",
 in **_Proceedings of the 27th INTERSPEECH Conference (INTERSPEECH)_**, Long Paper, pp.2790-2798, Sydney, Australia, September–October 2026. {% include bibtex-button.html key="meng2026similarity" %}
 
