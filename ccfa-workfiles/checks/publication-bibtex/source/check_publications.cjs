@@ -14,7 +14,7 @@ async function main() {
   const output = path.join(root, 'ccfa-workfiles/checks/publication-bibtex/build');
   fs.mkdirSync(output, {recursive:true});
   const citations = JSON.parse(fs.readFileSync(path.join(root,'docs/_data/publications.json'),'utf8'));
-  assert.strictEqual(Object.keys(citations).length,44);
+  assert.strictEqual(Object.keys(citations).length,45);
   const usedKeys=[];
   const css = fs.readFileSync(path.join(root,'docs/_sass/jekyll-theme-minimal.scss'),'utf8').replace(/^@import[^\n]*\n/gm,'').replace(/\/\/[^\n]*/g,'');
   const javascript = fs.readFileSync(path.join(root,'docs/assets/js/bibtex.js'),'utf8');
@@ -41,7 +41,7 @@ async function main() {
     assert(!/\{%|\{\{\s*(site\.|page\.|content\b|'\/assets\/)/.test(layout), 'Unrendered template');
     const filename=path.join(output,kind+'.html');fs.writeFileSync(filename,layout,'utf8');pages[kind]=filename;
   }
-  assert.strictEqual(new Set(usedKeys).size,44);
+  assert.strictEqual(new Set(usedKeys).size,45);
   for (const [key,entry] of Object.entries(citations)) {
     assert(entry.bibtex.startsWith('@')&&entry.bibtex.includes('{'+key+','));
     assert.strictEqual(entry.bibtex.split('{').length,entry.bibtex.split('}').length,'Unbalanced citation '+key);
@@ -67,7 +67,7 @@ async function main() {
         await page.setViewportSize({width,height:1000});
         await page.goto(pathToFileURL(pages[kind]).href);
         const buttons=page.locator('.bibtex-toggle');
-        assert.strictEqual(await buttons.count(),kind==='journal'?21:23);
+        assert.strictEqual(await buttons.count(),kind==='journal'?21:24);
         assert.strictEqual(await page.locator('.bibtex-toggle[hidden]').count(),0);
         assert.strictEqual(await page.locator('.bibtex-panel:not([hidden])').count(),0);
         const placement=await buttons.evaluateAll(items=>items.map(button=>({inList:!!button.closest('li'),inParagraph:button.parentElement.tagName==='P'})));

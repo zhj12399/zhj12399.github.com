@@ -486,6 +486,23 @@
       "url": "https://doi.org/10.1109/jbhi.2024.3487012"
     }
   },
+  "yang2027lmtc": {
+    "id": "c24",
+    "title": "LMTC: Quantizing KV Caches for How Attention Reads Them in Omni-Modal LLMs",
+    "bibtex": "@inproceedings{yang2027lmtc,\n  title = {{LMTC: Quantizing KV Caches for How Attention Reads Them in Omni-Modal LLMs}},\n  author = {Yang, Haolin and Zhao, Lingxiao and Zhang, Haojie and Yu, Fangxu and Lu, Yifan and Zhuang, Xinlin and Liu, Xiwei and Razzak, Imran and Khan, Muhammad Haris},\n  booktitle = {The Fifteenth International Conference on Learning Representations},\n  year = {2027},\n  location = {San Francisco, USA},\n  note = {Accepted}\n}",
+    "verified_on": "2026-12-17",
+    "key_source": "Generated from the site owner’s OpenReview author page and submitted manuscript",
+    "sources": [],
+    "verification_note": "The site owner supplied the OpenReview author page (decision shown as Accept) and the manuscript PDF. The title and author list come from those. ICLR 2027 (the Fifteenth International Conference on Learning Representations) is announced for San Francisco, USA, in April 2027 by the conference site and listings. No proceedings page, DOI or page numbers exist yet, so none are given.",
+    "metadata": {
+      "title": "{LMTC: Quantizing KV Caches for How Attention Reads Them in Omni-Modal LLMs}",
+      "author": "Yang, Haolin and Zhao, Lingxiao and Zhang, Haojie and Yu, Fangxu and Lu, Yifan and Zhuang, Xinlin and Liu, Xiwei and Razzak, Imran and Khan, Muhammad Haris",
+      "booktitle": "The Fifteenth International Conference on Learning Representations",
+      "year": "2027",
+      "location": "San Francisco, USA",
+      "note": "Accepted"
+    }
+  },
   "meng2026similarity": {
     "id": "c01",
     "title": "Similarity as Evidence: An Explainable Siamese Framework for Snore Sound Classification",

@@ -1,4 +1,9 @@
 # Conference Paper
+## 2027
+* Haolin Yang, Lingxiao Zhao, **Haojie Zhang**, Fangxu Yu, Yifan Lu, Xinlin Zhuang, Xiwei Liu, Imran Razzak, and Muhammad Haris Khan,
+"LMTC: Quantizing KV Caches for How Attention Reads Them in Omni-Modal LLMs",
+in **_Proceedings of the 15th International Conference on Learning Representations (ICLR)_**, Accepted, San Francisco, USA, April 2027. {% include bibtex-button.html key="yang2027lmtc" %}
+
 ## 2026
 * Boyang Meng\#, Mengkai Sun\#, Haojie Zhang, Kun Qian\*, Wei Xue, Bin Hu\*, and Björn W Schuller,
 "[Similarity as Evidence: An Explainable Siamese Framework for Snore Sound Classification](https://www.isca-archive.org/interspeech_2026/meng26f_interspeech.html)",
