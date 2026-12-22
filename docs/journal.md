@@ -1,8 +1,8 @@
 # Journal Paper
 ## 2026
 * Enze Li, Xin Ma, Yifan Feng, Yang Tan, **Haojie Zhang**, Kun Qian\*, Bin Hu\*, and Björn W. Schuller,
-"E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening",
-**_Pattern Recognition_**, Accepted, pp.1-35, 2026. {% include bibtex-button.html key="li2026e2p" %}
+"[E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening](https://www.sciencedirect.com/science/article/pii/S0031320326025264)",
+**_Pattern Recognition_**, Art. no. 115563, 2026. {% include bibtex-button.html key="li2026e2p" %}
 
 * Enze Li, **Haojie Zhang**, Xin Ma, Kun Qian\*, Fuze Tian\*, Bin Hu\*, Yoshiharu Yamamoto, and Björn W. Schuller,
 "[Sound from Ear to Heart: Introducing an In-Ear Acquisition and AI-Based System for Mobile Cardiovascular Health Monitoring](https://ieeexplore.ieee.org/document/11816556)",

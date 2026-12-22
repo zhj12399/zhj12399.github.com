@@ -1,20 +1,23 @@
 {
   "li2026e2p": {
     "id": "j21",
-    "title": "E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening",
-    "bibtex": "@article{li2026e2p,\n  title = {{E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening}},\n  author = {Li, Enze and Ma, Xin and Feng, Yifan and Tan, Yang and Zhang, Haojie and Qian, Kun and Hu, Bin and Schuller, Björn W.},\n  journal = {Pattern Recognition},\n  year = {2026},\n  pages = {1--35},\n  note = {Accepted},\n  publisher = {Elsevier}\n}",
-    "verified_on": "2026-12-10",
-    "key_source": "Generated from the site owner’s acceptance e-mail and accepted manuscript",
-    "sources": [],
-    "verification_note": "The site owner supplied the acceptance e-mail and the 35-page accepted manuscript. The journal, author list, year and page count come from those. The paper is not yet published, so no DOI, volume, issue or publisher page exists yet.",
+    "title": "E2P-KDNet: ECG-to-PCG privileged knowledge distillation network for PCG-only cardiac screening",
+    "bibtex": "@article{li2026e2p,\n  title = {{E2P-KDNet: ECG-to-PCG privileged knowledge distillation network for PCG-only cardiac screening}},\n  author = {Li, Enze and Ma, Xin and Feng, Yifan and Tan, Yang and Zhang, Haojie and Qian, Kun and Hu, Bin and Schuller, Björn W.},\n  journal = {Pattern Recognition},\n  year = {2026},\n  pages = {115563},\n  doi = {10.1016/j.patcog.2026.115563},\n  publisher = {Elsevier BV},\n  url = {https://doi.org/10.1016/j.patcog.2026.115563}\n}",
+    "verified_on": "2026-12-22",
+    "key_source": "Generated in Scholar-style format from Crossref-registered metadata",
+    "sources": [
+      "https://api.crossref.org/works/10.1016/j.patcog.2026.115563"
+    ],
+    "verification_note": "Publisher-registered metadata (Crossref deposit of 2026-12-19): journal, author list, article number 115563 and DOI. Crossref lists no volume or issue yet, so none is given. Not checked against the author Scholar record.",
     "metadata": {
-      "title": "{E2P-KDNet: ECG-to-PCG Privileged Knowledge Distillation Network for PCG-only Cardiac Screening}",
+      "title": "{E2P-KDNet: ECG-to-PCG privileged knowledge distillation network for PCG-only cardiac screening}",
       "author": "Li, Enze and Ma, Xin and Feng, Yifan and Tan, Yang and Zhang, Haojie and Qian, Kun and Hu, Bin and Schuller, Björn W.",
       "journal": "Pattern Recognition",
       "year": "2026",
-      "pages": "1--35",
-      "note": "Accepted",
-      "publisher": "Elsevier"
+      "pages": "115563",
+      "doi": "10.1016/j.patcog.2026.115563",
+      "publisher": "Elsevier BV",
+      "url": "https://doi.org/10.1016/j.patcog.2026.115563"
     }
   },
   "li2026sound": {
